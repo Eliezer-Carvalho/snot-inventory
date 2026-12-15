@@ -15,9 +15,9 @@ export default defineConfig({
     },
 
     manifest: {
-      name: 'snot-invetory',
+      name: 'snot-inventory',
       short_name: '\u001asnot',
-      description: 'snot-invetory',
+      description: 'snot-inventory',
       theme_color: '#ffffff',
     },
 
