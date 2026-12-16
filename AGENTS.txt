@@ -650,3 +650,117 @@
 [34m41.53.660.916[0m [32mI [0mslot print_timing: id  2 | task 51368 |    graphs reused =      51548
 [34m41.53.660.916[0m [32mI [0mslot print_timing: id  2 | task 51368 |   graph reallocs =        317    /    45        (same size) / (changed size)
 [34m41.53.663.122[0m [32mI [0mslot      release: id  2 | task 51368 | stop processing: n_tokens = 63054, truncated = 0
+[34m48.06.666.449[0m [32mI [0mslot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.999 (> 0.100 thold), f_keep = 1.000
+[34m48.06.666.881[0m [32mI [0mslot launch_slot_: id  2 | task 51840 | processing task, is_child = 0
+[34m48.10.339.921[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    117, tg =  38.36 t/s, tg_3s =  38.69 t/s
+[34m48.13.347.291[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    231, tg =  38.13 t/s, tg_3s =  37.91 t/s
+[34m48.16.351.123[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    347, tg =  38.29 t/s, tg_3s =  38.62 t/s
+[34m48.19.361.252[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    464, tg =  38.44 t/s, tg_3s =  38.87 t/s
+[34m48.22.383.839[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    583, tg =  38.62 t/s, tg_3s =  39.37 t/s
+[34m48.25.385.392[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    699, tg =  38.63 t/s, tg_3s =  38.65 t/s
+[34m48.28.385.617[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    817, tg =  38.73 t/s, tg_3s =  39.33 t/s
+[34m48.31.400.693[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =    935, tg =  38.78 t/s, tg_3s =  39.14 t/s
+[34m48.34.405.723[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1051, tg =  38.76 t/s, tg_3s =  38.60 t/s
+[34m48.37.432.877[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1166, tg =  38.68 t/s, tg_3s =  37.99 t/s
+[34m48.40.441.023[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1280, tg =  38.61 t/s, tg_3s =  37.90 t/s
+[34m48.43.443.893[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1395, tg =  38.58 t/s, tg_3s =  38.30 t/s
+[34m48.46.456.541[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1509, tg =  38.53 t/s, tg_3s =  37.84 t/s
+[34m48.49.458.568[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1622, tg =  38.46 t/s, tg_3s =  37.64 t/s
+[34m48.52.470.236[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1736, tg =  38.42 t/s, tg_3s =  37.85 t/s
+[34m48.55.495.197[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1851, tg =  38.40 t/s, tg_3s =  38.02 t/s
+[34m48.58.523.353[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   1964, tg =  38.33 t/s, tg_3s =  37.32 t/s
+[34m49.01.546.869[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2076, tg =  38.26 t/s, tg_3s =  37.04 t/s
+[34m49.04.547.539[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2187, tg =  38.20 t/s, tg_3s =  36.99 t/s
+[34m49.07.559.560[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2300, tg =  38.16 t/s, tg_3s =  37.52 t/s
+[34m49.10.582.542[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2412, tg =  38.11 t/s, tg_3s =  37.05 t/s
+[34m49.13.584.252[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2525, tg =  38.09 t/s, tg_3s =  37.65 t/s
+[34m49.16.600.126[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2638, tg =  38.06 t/s, tg_3s =  37.47 t/s
+[34m49.19.604.644[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2750, tg =  38.03 t/s, tg_3s =  37.28 t/s
+[34m49.22.609.495[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2860, tg =  37.97 t/s, tg_3s =  36.61 t/s
+[34m49.25.626.255[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   2972, tg =  37.94 t/s, tg_3s =  37.13 t/s
+[34m49.28.633.601[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3084, tg =  37.91 t/s, tg_3s =  37.24 t/s
+[34m49.31.650.657[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3197, tg =  37.90 t/s, tg_3s =  37.45 t/s
+[34m49.34.657.174[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3308, tg =  37.86 t/s, tg_3s =  36.92 t/s
+[34m49.37.666.016[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3419, tg =  37.83 t/s, tg_3s =  36.89 t/s
+[34m49.40.689.519[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3532, tg =  37.82 t/s, tg_3s =  37.37 t/s
+[34m49.43.714.590[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3645, tg =  37.80 t/s, tg_3s =  37.35 t/s
+[34m49.46.719.275[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3756, tg =  37.78 t/s, tg_3s =  36.94 t/s
+[34m49.49.726.416[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3867, tg =  37.75 t/s, tg_3s =  36.91 t/s
+[34m49.52.742.606[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   3978, tg =  37.72 t/s, tg_3s =  36.80 t/s
+[34m49.55.749.508[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4090, tg =  37.71 t/s, tg_3s =  37.25 t/s
+[34m49.58.763.512[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4202, tg =  37.69 t/s, tg_3s =  37.16 t/s
+[34m50.01.787.765[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4315, tg =  37.69 t/s, tg_3s =  37.36 t/s
+[34m50.04.795.187[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4426, tg =  37.67 t/s, tg_3s =  36.91 t/s
+[34m50.07.811.822[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4534, tg =  37.62 t/s, tg_3s =  35.80 t/s
+[34m50.10.831.174[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4643, tg =  37.58 t/s, tg_3s =  36.10 t/s
+[34m50.13.835.180[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4755, tg =  37.58 t/s, tg_3s =  37.28 t/s
+[34m50.16.839.957[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4865, tg =  37.55 t/s, tg_3s =  36.61 t/s
+[34m50.19.860.696[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   4977, tg =  37.54 t/s, tg_3s =  37.08 t/s
+[34m50.22.877.339[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5088, tg =  37.53 t/s, tg_3s =  36.80 t/s
+[34m50.25.890.416[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5198, tg =  37.50 t/s, tg_3s =  36.51 t/s
+[34m50.28.901.338[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5310, tg =  37.50 t/s, tg_3s =  37.20 t/s
+[34m50.31.923.840[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5423, tg =  37.49 t/s, tg_3s =  37.39 t/s
+[34m50.34.939.910[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5536, tg =  37.49 t/s, tg_3s =  37.47 t/s
+[34m50.37.958.988[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5648, tg =  37.49 t/s, tg_3s =  37.10 t/s
+[34m50.40.985.720[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5756, tg =  37.45 t/s, tg_3s =  35.68 t/s
+[34m50.43.988.062[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5864, tg =  37.42 t/s, tg_3s =  35.97 t/s
+[34m50.46.993.618[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   5974, tg =  37.41 t/s, tg_3s =  36.60 t/s
+[34m50.50.009.698[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   6081, tg =  37.37 t/s, tg_3s =  35.48 t/s
+[34m50.53.021.263[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   6191, tg =  37.36 t/s, tg_3s =  36.53 t/s
+[34m50.56.025.582[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   6301, tg =  37.34 t/s, tg_3s =  36.61 t/s
+[34m50.59.029.929[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   6409, tg =  37.32 t/s, tg_3s =  35.95 t/s
+[34m51.02.038.907[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   6520, tg =  37.31 t/s, tg_3s =  36.89 t/s
+[34m51.05.056.692[0m [32mI [0mslot print_timing: id  2 | task 51840 | n_gen =   6630, tg =  37.30 t/s, tg_3s =  36.45 t/s
+[34m51.07.333.125[0m [32mI [0mslot print_timing: id  2 | task 51840 | prompt eval time =     648.88 ms /    35 tokens (   18.54 ms per token,    53.94 tokens per second)
+[34m51.07.333.131[0m [32mI [0mslot print_timing: id  2 | task 51840 |        eval time =  180017.32 ms /  6714 tokens (   26.82 ms per token,    37.29 tokens per second)
+[34m51.07.333.137[0m [32mI [0mslot print_timing: id  2 | task 51840 |       total time =  180666.20 ms /  6749 tokens
+[34m51.07.333.137[0m [32mI [0mslot print_timing: id  2 | task 51840 |    graphs reused =      58260
+[34m51.07.333.138[0m [32mI [0mslot print_timing: id  2 | task 51840 |   graph reallocs =        318    /    47        (same size) / (changed size)
+[34m51.07.336.196[0m [32mI [0mslot      release: id  2 | task 51840 | stop processing: n_tokens = 69802, truncated = 0
+[34m51.08.140.170[0m [32mI [0mslot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 1.000
+[34m51.08.141.137[0m [32mI [0mslot launch_slot_: id  2 | task 58557 | processing task, is_child = 0
+[34m51.11.508.364[0m [32mI [0mslot print_timing: id  2 | task 58557 | n_gen =    109, tg =  35.91 t/s, tg_3s =  36.24 t/s
+[34m51.14.532.435[0m [32mI [0mslot print_timing: id  2 | task 58557 | n_gen =    220, tg =  36.31 t/s, tg_3s =  36.71 t/s
+[34m51.16.326.246[0m [32mI [0mslot print_timing: id  2 | task 58557 | prompt eval time =     359.26 ms /    27 tokens (   13.31 ms per token,    75.15 tokens per second)
+[34m51.16.326.253[0m [32mI [0mslot print_timing: id  2 | task 58557 |        eval time =    7825.80 ms /   287 tokens (   27.36 ms per token,    36.55 tokens per second)
+[34m51.16.326.254[0m [32mI [0mslot print_timing: id  2 | task 58557 |       total time =    8185.06 ms /   314 tokens
+[34m51.16.326.254[0m [32mI [0mslot print_timing: id  2 | task 58557 |    graphs reused =      58545
+[34m51.16.326.255[0m [32mI [0mslot print_timing: id  2 | task 58557 |   graph reallocs =        319    /    49        (same size) / (changed size)
+[34m51.16.328.689[0m [32mI [0mslot      release: id  2 | task 58557 | stop processing: n_tokens = 70115, truncated = 0
+[34m52.50.269.936[0m [32mI [0mslot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 1.000
+[34m52.50.270.351[0m [32mI [0mslot launch_slot_: id  2 | task 58846 | processing task, is_child = 0
+[34m52.53.969.477[0m [32mI [0mslot print_timing: id  2 | task 58846 | n_gen =    117, tg =  38.55 t/s, tg_3s =  38.88 t/s
+[34m52.56.985.805[0m [32mI [0mslot print_timing: id  2 | task 58846 | n_gen =    234, tg =  38.67 t/s, tg_3s =  38.79 t/s
+[34m52.59.494.198[0m [32mI [0mslot print_timing: id  2 | task 58846 | prompt eval time =     689.79 ms /    16 tokens (   43.11 ms per token,    23.20 tokens per second)
+[34m52.59.494.203[0m [32mI [0mslot print_timing: id  2 | task 58846 |        eval time =    8534.02 ms /   330 tokens (   25.94 ms per token,    38.55 tokens per second)
+[34m52.59.494.204[0m [32mI [0mslot print_timing: id  2 | task 58846 |       total time =    9223.81 ms /   346 tokens
+[34m52.59.494.205[0m [32mI [0mslot print_timing: id  2 | task 58846 |    graphs reused =      58873
+[34m52.59.494.205[0m [32mI [0mslot print_timing: id  2 | task 58846 |   graph reallocs =        320    /    51        (same size) / (changed size)
+[34m52.59.496.657[0m [32mI [0mslot      release: id  2 | task 58846 | stop processing: n_tokens = 70460, truncated = 0
+[34m53.00.337.856[0m [32mI [0mslot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 1.000
+[34m53.00.339.376[0m [32mI [0mslot launch_slot_: id  2 | task 59179 | processing task, is_child = 0
+[34m53.03.694.701[0m [32mI [0mslot print_timing: id  2 | task 59179 | n_gen =    115, tg =  37.92 t/s, tg_3s =  38.25 t/s
+[34m53.03.913.572[0m [32mI [0mslot print_timing: id  2 | task 59179 | prompt eval time =     348.93 ms /    29 tokens (   12.03 ms per token,    83.11 tokens per second)
+[34m53.03.913.585[0m [32mI [0mslot print_timing: id  2 | task 59179 |        eval time =    3225.17 ms /   123 tokens (   26.44 ms per token,    37.83 tokens per second)
+[34m53.03.913.586[0m [32mI [0mslot print_timing: id  2 | task 59179 |       total time =    3574.10 ms /   152 tokens
+[34m53.03.913.587[0m [32mI [0mslot print_timing: id  2 | task 59179 |    graphs reused =      58994
+[34m53.03.913.588[0m [32mI [0mslot print_timing: id  2 | task 59179 |   graph reallocs =        321    /    53        (same size) / (changed size)
+[34m53.03.916.089[0m [32mI [0mslot      release: id  2 | task 59179 | stop processing: n_tokens = 70611, truncated = 0
+[34m53.23.085.222[0m [32mI [0mslot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 1.000
+[34m53.23.085.780[0m [32mI [0mslot launch_slot_: id  2 | task 59304 | processing task, is_child = 0
+[34m53.26.775.048[0m [32mI [0mslot print_timing: id  2 | task 59304 | n_gen =    115, tg =  37.82 t/s, tg_3s =  38.15 t/s
+[34m53.29.798.143[0m [32mI [0mslot print_timing: id  2 | task 59304 | n_gen =    230, tg =  37.93 t/s, tg_3s =  38.04 t/s
+[34m53.30.983.193[0m [32mI [0mslot print_timing: id  2 | task 59304 | prompt eval time =     675.08 ms /    15 tokens (   45.01 ms per token,    22.22 tokens per second)
+[34m53.30.983.200[0m [32mI [0mslot print_timing: id  2 | task 59304 |        eval time =    7222.27 ms /   275 tokens (   26.36 ms per token,    37.94 tokens per second)
+[34m53.30.983.201[0m [32mI [0mslot print_timing: id  2 | task 59304 |       total time =    7897.34 ms /   290 tokens
+[34m53.30.983.202[0m [32mI [0mslot print_timing: id  2 | task 59304 |    graphs reused =      59267
+[34m53.30.983.203[0m [32mI [0mslot print_timing: id  2 | task 59304 |   graph reallocs =        322    /    55        (same size) / (changed size)
+[34m53.30.985.769[0m [32mI [0mslot      release: id  2 | task 59304 | stop processing: n_tokens = 70900, truncated = 0
+[34m53.31.720.358[0m [32mI [0mslot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 1.000
+[34m53.31.721.894[0m [32mI [0mslot launch_slot_: id  2 | task 59582 | processing task, is_child = 0
+[34m53.34.638.690[0m [32mI [0mslot print_timing: id  2 | task 59582 | prompt eval time =     358.32 ms /    29 tokens (   12.36 ms per token,    80.93 tokens per second)
+[34m53.34.638.697[0m [32mI [0mslot print_timing: id  2 | task 59582 |        eval time =    2558.39 ms /    98 tokens (   26.38 ms per token,    37.91 tokens per second)
+[34m53.34.638.699[0m [32mI [0mslot print_timing: id  2 | task 59582 |       total time =    2916.71 ms /   127 tokens
+[34m53.34.638.711[0m [32mI [0mslot print_timing: id  2 | task 59582 |    graphs reused =      59363
+[34m53.34.638.712[0m [32mI [0mslot print_timing: id  2 | task 59582 |   graph reallocs =        323    /    57        (same size) / (changed size)
+[34m53.34.641.769[0m [32mI [0mslot      release: id  2 | task 59582 | stop processing: n_tokens = 71026, truncated = 0

@@ -72,3 +72,15 @@ Estudar open code - ficheiro para definir modelos locais - ficheiro para definir
 ```cmd
 "C:\Users\Admin\llama.cpp\build-inkling\bin\Release\llama-server.exe" -m "C:\Users\Admin\Desktop\IP Estágio Curricular\AI MODELS\LLM\Inkling 2 Mini 26B\Inkling-2-Mini-UD-Q2_K_XL.gguf" -c 250000 --jinja --temp 0.6 -ngl 99 --log-file "C:\Users\Admin\Desktop\snot-inventory\AGENTS.txt" --host 127.0.0.1 --port 8080 -fa on -ctk q8_0 -ctv q8_0
 ```
+
+
+
+
+
+Implementar datas na database <br>
+Manage clean database
+
+
+
+
+

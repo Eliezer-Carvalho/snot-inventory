@@ -18,7 +18,7 @@ export default defineConfig({
       name: 'snot-inventory',
       short_name: 'snot',
       description: 'snot-inventory',
-      theme_color: '#ffffff',
+      theme_color: '#1E9D8B',
     },
 
     workbox: {
