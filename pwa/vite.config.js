@@ -4,19 +4,19 @@ import react from '@vitejs/plugin-react'
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: "/snot-inventory/",
   plugins: [react(), VitePWA({
-    base: "/snot-inventory/",
     registerType: 'prompt',
-    injectRegister: false,
+    injectRegister: 'auto',
 
     pwaAssets: {
-      disabled: false,
-      config: true,
+      disabled: true, // Aqui meti True porque ainda não tenho um logo
+      config: false,
     },
 
     manifest: {
       name: 'snot-inventory',
-      short_name: '\u001asnot',
+      short_name: 'snot',
       description: 'snot-inventory',
       theme_color: '#ffffff',
     },
