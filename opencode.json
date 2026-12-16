@@ -59,7 +59,7 @@
         },
         {
             "action": "read",
-            "resource": "Agents.MD",
+            "resource": "Agents.md",
             "effect": "allow"
         }
     ]
