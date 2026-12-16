@@ -1,0 +1,66 @@
+
+{
+    "$schema": "https://opencode.ai/config.json",
+    "permissions": [
+        { 
+            "action": "*",
+            "resource": "*",
+            "effect": "deny"
+        },
+        {
+            "action": "question",
+            "resource": "*",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa/src",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa/index.html",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa/src/App.jsx",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa/src/main.jsx",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa/src/components",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa/src/components/*.jsx",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "pwa/src/components/*.css",
+            "effect": "allow"
+        },
+        {
+            "action": "edit",
+            "resource": "pwa/src/components/*.css",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
+            "resource": "Agents.MD",
+            "effect": "allow"
+        }
+    ]
+}
