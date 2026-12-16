@@ -58,3 +58,6 @@ export default defineConfig({
 })
 
 ```
+
+
+Na parte de salvar a pasta, ao clicar no botão para exportar aparece "tem a certeza" e depois um botão, guardar e exportar

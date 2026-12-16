@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 import Input from "./components/Inputs/Input";
-
+import Inputs_Table from "./components/Inputs_Table/Inputs_Table";
 
 
 function App () {
@@ -11,21 +11,34 @@ function App () {
     const [local, setLocal] = useState ("");
     const [edificio, setEdificio] = useState ("");
     const [sala, setSala] = useState ("");
-    const [quadros, setQuadros] = useState ("")
+    const [quadro, setQuadro] = useState ("")
     
-    const [dispositivos, setDispositivos] = useState ("")
-    const [fila, setFila] = useState ("")
-    const [pos, setPos] = useState ("")
+    const [table, setTable] = useState (
+        [
+            {
+                "id": crypto.randomUUID (),
+                "dispositivo": "",
+                "fila": 0,
+                "posição": 0,
+                "estado": "",
+                "tipo": "",
+                "marca": "",
+                "corrente_nom": ""
+            }
+        ]
+    )
     
 
-
+    
     return (
         <>
             <Input label = "Linha" setValor = {setLinha}/>
             <Input label = "Local" setValor = {setLocal}/>
             <Input label = "Edifício" setValor = {setEdificio}/>
             <Input label = "Sala" setValor = {setSala}/>
+            <Input label = "Quadro" setValor = {setQuadro}/>
 
+            <Inputs_Table table = {table} setTable = {setTable}/>
             
         </>
     )
