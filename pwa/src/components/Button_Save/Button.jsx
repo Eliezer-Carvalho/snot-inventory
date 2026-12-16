@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./Button.css"
 
 import Database_Add from "../../services/database_add";
 import Database_To_CSV from "../../services/database_to_csv";
@@ -68,11 +69,11 @@ function Button_Save ({
 
             {estado && (
 
-                <div className = "Pop-Up_Save_Screen_Div">
+                <div className = "Pop_Up_Save_Screen_Div">
 
                     <h3> Tem a certeza que deseja guardar ? </h3>
 
-                    <div className = "Pop-Up_Save_Screen">
+                    <div className = "Pop_Up_Save_Screen">
 
                         <button type = "button" onClick = {() => After_Save ()}> Guardar Dados </button>
                         {msg_save_db && (

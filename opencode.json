@@ -29,6 +29,16 @@
         },
         {
             "action": "read",
+            "resource": "pwa/src/App.css",
+            "effect": "allow"
+        },
+        {
+            "action": "edit",
+            "resource": "pwa/src/App.css",
+            "effect": "allow"
+        },
+        {
+            "action": "read",
             "resource": "pwa/src/App.jsx",
             "effect": "allow"
         },

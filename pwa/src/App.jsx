@@ -24,7 +24,7 @@ function App () {
                 "estado": "",
                 "tipo": "",
                 "marca": "",
-                "corrente_nom": ""
+                "corrente_nom": 0
             }
         ]
     )

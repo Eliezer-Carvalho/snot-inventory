@@ -1,0 +1,172 @@
+/* Button_Save */
+.Button_Div {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0 0 12px;
+}
+
+.Button button {
+    background: #1f2937;
+    color: #ffffff;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    font-family: inherit;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.Button button:hover {
+    background: #111827;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.Button button:active {
+    transform: translateY(1px);
+}
+
+/* Pop-Up */
+.Pop_Up_Save_Screen_Div {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px;
+    background: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    animation: popupFade 0.2s ease both;
+}
+
+.Pop_Up_Save_Screen_Div h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-align: center;
+}
+
+.Pop_Up_Save_Screen {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 18px;
+    width: 100%;
+    max-width: 320px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    animation: popupCard 0.25s ease both;
+}
+
+@keyframes popupFade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes popupCard {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.Pop_Up_Save_Screen button {
+    width: 100%;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+/* Guardar Dados */
+.Pop_Up_Save_Screen button:nth-of-type(1) {
+    background: #1f2937;
+    color: #ffffff;
+}
+
+.Pop_Up_Save_Screen button:nth-of-type(1):hover {
+    background: #111827;
+}
+
+/* Exportar CSV */
+.Pop_Up_Save_Screen button:nth-of-type(2) {
+    background: #ffffff;
+    color: #1f2937;
+    border: 1px solid #d1d5db;
+}
+
+.Pop_Up_Save_Screen button:nth-of-type(2):hover {
+    background: #f3f4f6;
+}
+
+/* Cancelar */
+.Pop_Up_Save_Screen button:nth-of-type(3) {
+    background: transparent;
+    color: #6b7280;
+    border: 1px solid #e5e7eb;
+}
+
+.Pop_Up_Save_Screen button:nth-of-type(3):hover {
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+.Pop_Up_Save_Screen p {
+    margin: 0;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #1f2937;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+@media (max-width: 640px) {
+    .Button button {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+    }
+
+    .Pop_Up_Save_Screen_Div {
+        padding: 12px;
+    }
+
+    .Pop_Up_Save_Screen_Div h3 {
+        font-size: 0.95rem;
+    }
+
+    .Pop_Up_Save_Screen {
+        padding: 16px;
+        border-radius: 10px;
+        max-width: 300px;
+    }
+
+    .Pop_Up_Save_Screen button {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+}
