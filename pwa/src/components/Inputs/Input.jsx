@@ -3,7 +3,7 @@ import { useState } from "react";
 import "./Input.css"
 
 
-function Input ({label, setValor}) {
+function Input ({label, valor, setValor}) {
 
     const fem = ["Linha", "Sala"].includes (label)
 
@@ -18,7 +18,8 @@ function Input ({label, setValor}) {
             <div className = "Input_Box_Div">
                 <input 
                     className = "Input_Box" 
-                    type = "text" 
+                    type = "text"
+                    value = {valor}
                     placeholder = {`Indique ${fem ? "uma" : "um"} ${label.toLowerCase ()}`}
                     onChange = {(event) => setValor (event.target.value)}    
                 /> 

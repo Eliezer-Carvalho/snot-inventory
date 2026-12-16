@@ -13,6 +13,11 @@ npm install dexie dexie-react-hooks
 <b>Papa Parse</b> gera CSV's. <br>
 <b>JSZip</b> cria pastas ZIP. <br>
 
+```cmd
+npm install papaparse
+```
+
+
 
 ```cmd
 npm create @vite-pwa/pwa@latest

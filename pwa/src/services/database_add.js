@@ -5,6 +5,8 @@ async function Database_Add (Linha, Local, Edifício, Sala, Quadro, Tabela) {
 
     try {
 
+        //await Database.dados.clear ();
+
         const Dados = Tabela.map ((Registos) => ({
 
             id: Registos.id,
@@ -14,18 +16,28 @@ async function Database_Add (Linha, Local, Edifício, Sala, Quadro, Tabela) {
             sala: Sala,
             quadro: Quadro,
 
-            dispositivo: Tabela.dispositivo,
-            fila: Tabela.fila,
-            posição: Tabela.posição,
-            estado: Tabela.estado,
-            tipo: Tabela.tipo,
-            marca: Tabela.marca,
-            corrente_nom: Tabela.corrente_nom
+            dispositivo: Registos.dispositivo,
+            fila: Registos.fila,
+            posição: Registos.posição,
+            estado: Registos.estado,
+            tipo: Registos.tipo,
+            marca: Registos.marca,
+            corrente_nom: Registos.corrente_nom
         }))
 
         await Database.transaction("rw", Database.dados, async () => {
             await Database.dados.bulkAdd (Dados)
         })
+
+        
+        //const teste = await Database.dados.toArray ();
+        //console.table (Dados);
+
+        return {
+            "success": true,
+            "message": "Dados guardados na base de dados local!"
+        }
+
     }
 
     catch (error) {

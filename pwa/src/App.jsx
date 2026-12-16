@@ -33,13 +33,20 @@ function App () {
     
     return (
         <>
-            <Button Linha = {linha} Local = {local} Edifício = {edificio} Sala = {sala} quadro = {quadro} Tabela = {table} />
+            <Button 
+                setLinha = {setLinha} Linha = {linha} 
+                setLocal = {setLocal} Local = {local}
+                setEdifício = {setEdificio} Edifício = {edificio}
+                setSala = {setSala} Sala = {sala}
+                setQuadro = {setQuadro} Quadro = {quadro}
+                setTabela = {setTable} Tabela = {table}
+            />
 
-            <Input label = "Linha" setValor = {setLinha}/>
-            <Input label = "Local" setValor = {setLocal}/>
-            <Input label = "Edifício" setValor = {setEdificio}/>
-            <Input label = "Sala" setValor = {setSala}/>
-            <Input label = "Quadro" setValor = {setQuadro}/>
+            <Input label = "Linha" valor = {linha} setValor = {setLinha}/>
+            <Input label = "Local" valor = {local} setValor = {setLocal}/>
+            <Input label = "Edifício" valor = {edificio} setValor = {setEdificio}/>
+            <Input label = "Sala" valor = {sala} setValor = {setSala}/>
+            <Input label = "Quadro" valor = {quadro} setValor = {setQuadro}/>
 
             <Inputs_Table table = {table} setTable = {setTable}/>
             
