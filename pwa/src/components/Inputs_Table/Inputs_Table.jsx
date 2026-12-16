@@ -74,33 +74,36 @@ function Inputs_Table ({table, setTable}) {
                                     <input 
                                         type = "text" 
                                         value = {table.dispositivo} 
-                                        onChange = {(event) => setTable (prev => ({
-                                            ...prev,
-                                            dispositivo: event.target.value
-                                        }))}
-                                    /> 
+                                        onChange = {(event) => setTable (prev => prev.map (item => 
+                                            item.id === linha.id
+                                                ? {...item, dispositivo: event.target.value}
+                                                : item
+                                        ))}
+                                    /> {/* Se já houver o item ('item.id === linha.id') copia tudo o item já existente e só muda o dispositivo, se não, mete tudo do item */}
                                 </td>
 
                                 <td> 
                                     <input 
                                         type = "number" 
                                         value = {table.fila} 
-                                        onChange = {(event) => setTable (prev => ({
-                                            ...prev,
-                                            fila: event.target.value
-                                        }))}
-                                    /> 
+                                        onChange= {(event) => setTable (prev => prev.map (item => 
+                                            item.id === linha.id
+                                            ? {...item, fila: event.target.value}
+                                            : item
+                                        ))}
+                                    /> {/* Se já houver o item ('item.id === linha.id') copia tudo o item já existente e só muda a fila, se não, mete tudo do item */}
                                 </td>
 
                                 <td> 
                                     <input 
                                         type = "number" 
                                         value = {table.posição} 
-                                        onChange = {(event) => setTable (prev => ({
-                                            ...prev,
-                                            posição: event.target.value
-                                        }))}
-                                        /> 
+                                        onChange = {(event) => prev => prev.map (item => 
+                                            posição.id === linha.id
+                                            ? {...item, posição: event.target.value}
+                                            : item
+                                        )}
+                                        /> {/* Se já houver o item ('item.id === linha.id') copia tudo o item já existente e só muda a posição, se não, mete tudo do item */}
                                 </td>
 
                                 <td>
@@ -125,38 +128,41 @@ function Inputs_Table ({table, setTable}) {
                                     <input
                                         type = "text"
                                         value = {table.tipo}
-                                        onChange = {(event) => setTable (prev => ({
-                                            ...prev,
-                                            tipo: event.target.value
-                                        }))}
-                                    /> 
+                                        onChange = {(event) => prev => prev.map (item =>
+                                            item.id === linha.id
+                                            ? {...item, tipo: event.target.value}
+                                            : item
+                                        )}
+                                    /> {/* Se já houver o item ('item.id === linha.id') copia tudo o item já existente e só muda o tipo, se não, mete tudo do item */}
                                 </td>
                                 
                                 <td>
                                     <input
                                         type = "text"
                                         value = {table.marca}
-                                        onChange = {(event) => setTable (prev => ({
-                                            ...prev, 
-                                            marca: event.target.value
-                                        }))}
-                                    />
+                                        onChange = {(event) => prev => prev.map (item =>
+                                            item.id === linha.id
+                                            ? {...item, marca: event.target.value}
+                                            : item
+                                        )}
+                                    /> {/* Se já houver o item ('item.id === linha.id') copia tudo o item já existente e só muda a marca, se não, mete tudo do item */}
                                 </td>
 
                                 <td>
                                     <input
                                         type = "number"
                                         value = {table.corrente_nom}
-                                        onChange = {(event) => setTable (prev => ({
-                                            ...prev,
-                                            corrente_nom: event.target.value
-                                        }))}
-                                    />
+                                        onChange = {(event) => prev => prev.map (item =>
+                                            item.id === linha.id
+                                            ? {...item, corrente_nom: event.target.value}
+                                            : item
+                                        )}
+                                    /> {/* Se já houver o item ('item.id === linha.id') copia tudo o item já existente e só muda a corrente nominal, se não, mete tudo do item */}
                                 </td>
 
                                 <td>
                                     <button type = "button" onClick = {() => Remove_Linhas (linha.id)}> 
-
+                                        Eliminar Linha
                                     </button>
                                 </td>
                             
