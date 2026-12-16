@@ -78,7 +78,8 @@ Estudar open code - ficheiro para definir modelos locais - ficheiro para definir
 
 
 Implementar datas na database <br>
-Manage clean database
+Manage clean database Talvez adicionar um botão no pop up para resetar <br>
+
 
 
 

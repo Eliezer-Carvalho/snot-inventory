@@ -17,7 +17,7 @@
 }
 
 .Inputs_Table_Label {
-    font-size: 0.95rem;
+    font-size: 1.1rem;
     font-weight: 700;
     color: #111827;
     letter-spacing: 0.01em;
@@ -32,7 +32,7 @@
 .Inputs_Table_Table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 0.8rem;
+    font-size: 0.9rem;
 }
 
 .Inputs_Table_Table th,
@@ -47,7 +47,7 @@
     background: #1f2937;
     color: #f9fafb;
     text-align: center;
-    font-size: 0.6rem;
+    font-size: 0.7rem;
     font-weight: 700;
     letter-spacing: 0.05em;
 }
@@ -88,7 +88,7 @@
     width: 100%;
     min-width: 0;
     padding: 6px 8px;
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     font-weight: 500;
     font-family: inherit;
     color: #1f2937;
@@ -109,7 +109,7 @@
     width: 100%;
     min-width: 0;
     padding: 6px 8px;
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     font-weight: 500;
     font-family: inherit;
     color: #1f2937;
@@ -133,7 +133,7 @@
     color: #dc2626;
     padding: 5px 8px;
     border-radius: 6px;
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     font-weight: 600;
     font-family: inherit;
     cursor: pointer;
@@ -159,7 +159,7 @@
     border: 1px solid #2563eb;
     padding: 9px 18px;
     border-radius: 8px;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
     font-weight: 600;
     font-family: inherit;
     cursor: pointer;
@@ -183,11 +183,11 @@
     }
 
     .Inputs_Table_Label {
-        font-size: 0.8rem;
+        font-size: 0.75rem;
     }
 
     .Inputs_Table_Table {
-        font-size: 0.58rem;
+        font-size: 0.52rem;
     }
 
     .Inputs_Table_Table th,
@@ -196,20 +196,20 @@
     }
 
     .Inputs_Table_Table thead th {
-        font-size: 0.5rem;
+        font-size: 0.4rem;
         padding: 3px 2px;
-        letter-spacing: 0.03em;
+        letter-spacing: 0.02em;
     }
 
     .Inputs_Table_Table td input,
     .Inputs_Table_Table td select {
-        font-size: 0.58rem;
+        font-size: 0.52rem;
         padding: 3px 4px;
     }
 
     .Inputs_Table_Table td button {
-        font-size: 0.52rem;
-        padding: 3px 4px;
+        font-size: 0.35rem;
+        padding: 2px 3px;
     }
 
     .Inputs_Table_Table_Div {
@@ -221,7 +221,7 @@
     }
 
     .Inputs_Table_AddButton_Div button {
-        font-size: 0.75rem;
+        font-size: 0.72rem;
         padding: 7px 12px;
     }
 }

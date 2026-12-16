@@ -47,7 +47,7 @@ function Inputs_Table ({table, setTable}) {
         <div className = "Inputs_Table_Div">
             
             <div className = "Inputs_Table_Lable_Div"> 
-                <label className = "Inputs_Table_Label"> Quadros e Dispositivos </label>
+                <label className = "Inputs_Table_Label"> Dispositivos </label>
             </div>
 
             <div className = "Inputs_Table_Table_Div">
