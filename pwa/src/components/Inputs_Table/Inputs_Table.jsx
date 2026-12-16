@@ -29,7 +29,7 @@ function Inputs_Table ({table, setTable}) {
     }
 
 
-    const Remove_Linhas = (id) => {
+    const RemoveR_Linhas = (id) => {
         /* 
             Para remover uma linha, temos de receber o id da linha a eliminar e depois é seguir a mesma lógica de adicionar linha. Recuperamos o que já existe MENOS a linha que não queremos mais. 
         
@@ -161,7 +161,7 @@ function Inputs_Table ({table, setTable}) {
                                 </td>
 
                                 <td>
-                                    <button type = "button" onClick = {() => Remove_Linhas (linha.id)}> 
+                                    <button type = "button" onClick = {() => Remover_Linhas (linha.id)}> 
                                         Eliminar Linha
                                     </button>
                                 </td>

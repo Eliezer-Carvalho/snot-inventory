@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import Input from "./components/Inputs/Input";
 import Inputs_Table from "./components/Inputs_Table/Inputs_Table";
+import Button from "./components/Button_Save/Button";
 
 
 function App () {
@@ -32,6 +33,8 @@ function App () {
     
     return (
         <>
+            <Button Linha = {linha} Local = {local} Edifício = {edificio} Sala = {sala} quadro = {quadro} Tabela = {table} />
+
             <Input label = "Linha" setValor = {setLinha}/>
             <Input label = "Local" setValor = {setLocal}/>
             <Input label = "Edifício" setValor = {setEdificio}/>
