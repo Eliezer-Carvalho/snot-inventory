@@ -2,7 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 
 import App from './pages/App.jsx'
-import FrontPage from './pages/FrontPage.jsx';
+import Front_Page from './pages/FrontPage.jsx';
 
 
 const stand_alone = 
@@ -13,7 +13,7 @@ createRoot (document.getElementById ('root')).render (
   
   <StrictMode>
     
-    {stand_alone ? <App /> : <FrontPage />} 
+    {stand_alone ? <App /> : <Front_Page />} 
 
   </StrictMode>,
 
