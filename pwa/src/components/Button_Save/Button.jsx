@@ -24,7 +24,7 @@ function Button_Save ({
     const [msg_save_csv, setMsg_save_csv] = useState ("")
     const [msg_clear_db, setMsg_clear_db] = useState ("")
 
-    const is_online = navigator.onLine ? "true" : "false";
+    const is_online = navigator.onLine;
 
 
     async function After_Save_DB () {
@@ -76,7 +76,7 @@ function Button_Save ({
             }
         ]);
 
-        navigator.vibrate?.(100);
+        navigator.vibrate?.(300);
         setMsg_save_csv (output.message)
     }
 
