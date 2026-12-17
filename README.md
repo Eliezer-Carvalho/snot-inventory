@@ -12,12 +12,15 @@ npm install dexie dexie-react-hooks
 
 <b>Papa Parse</b> gera CSV's. <br>
 <b>JSZip</b> cria pastas ZIP. <br>
+<b>lucide-react</b> logos e icones para botoes etc. <br>
+
+```cmd
+npm install lucide-react
+```
 
 ```cmd
 npm install papaparse
 ```
-
-
 
 ```cmd
 npm create @vite-pwa/pwa@latest
@@ -73,12 +76,9 @@ Estudar open code - ficheiro para definir modelos locais - ficheiro para definir
 "C:\Users\Admin\llama.cpp\build-inkling\bin\Release\llama-server.exe" -m "C:\Users\Admin\Desktop\IP Estágio Curricular\AI MODELS\LLM\Inkling 2 Mini 26B\Inkling-2-Mini-UD-Q2_K_XL.gguf" -c 250000 --jinja --temp 0.6 -ngl 99 --log-file "C:\Users\Admin\Desktop\snot-inventory\AGENTS.txt" --host 127.0.0.1 --port 8080 -fa on -ctk q8_0 -ctv q8_0
 ```
 
-Implementar datas na database <br>
-Manage clean database Talvez adicionar um botão no pop up para resetar <br>
+
 Aprofundar papaparse <br>
-Adicionar validações.. dados vazios não podem ser enviados <br>
-Inputs continuam muito grandes, não dá jeito em telemovel, VER TAMBEM O FOCUS QUE É TERRIVEL EM TELEMOVEL <br>
-Sempre que sala ou exporta para csv, limpar e sair do popup. neste momento tenho os dois a acontecer mas não nas duas ocasiões.
+
 
 
 
