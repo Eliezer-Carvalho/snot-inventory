@@ -76,7 +76,7 @@ function Button_Save ({
             }
         ]);
 
-        navigator.vibrate?.(300);
+        navigator.vibrate?.(100);
         setMsg_save_csv (output.message)
     }
 
@@ -85,6 +85,7 @@ function Button_Save ({
         
         // Após clicar no botão para limpar a base de dados algo tem de acontecer
         const output = await Database_Clear ();
+        navigator.vibrate?.(100);
         setMsg_clear_db (output.message)
     }
 
