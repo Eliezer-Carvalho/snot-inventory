@@ -10,6 +10,13 @@ window.matchMedia ('(display-mode: standalone)').matches ||
 window.navigator.standalone === true; 
 
 
+alert (JSON.stringify ({
+    standalone: window.matchMedia('(display-mode: standalone)').matches,
+    ios: window.navigator.standalone,
+    fullscreen: window.matchMedia('(display-mode: fullscreen)').matches
+}));
+
+
 createRoot (document.getElementById ('root')).render (
   
   <StrictMode>
