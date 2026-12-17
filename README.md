@@ -89,4 +89,10 @@ git commit -m "Mensagem [skip ci]"
 ```
 
 
+<h1> Corrigido e Adicionado 17/12 </h1>
+
+- Database renovada
+- Adicionado botões
+- Adicionada opção de limpar base de dados
+- Alterado nome de ficheiro de exportação
 
