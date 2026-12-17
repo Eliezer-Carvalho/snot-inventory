@@ -3,10 +3,10 @@ import "./Button.css"
 
 import { DatabasePlus, Eraser, RectangleVerticalArrowDown, SavePen } from "lucide-react"
 
-
 import Database_Add from "../../services/database_add";
 import Database_To_CSV from "../../services/database_to_csv";
 import Database_Clear from "../../services/database_clear";
+
 
 
 function Button_Save ({
@@ -23,6 +23,9 @@ function Button_Save ({
     const [msg_save_db, setMsg_save_db] = useState ("")
     const [msg_save_csv, setMsg_save_csv] = useState ("")
     const [msg_clear_db, setMsg_clear_db] = useState ("")
+
+    const is_online = navigator.onLine ? "true" : "false";
+
 
     async function After_Save_DB () {
         
@@ -73,6 +76,7 @@ function Button_Save ({
             }
         ]);
 
+        navigator.vibrate?.(100);
         setMsg_save_csv (output.message)
     }
 
@@ -102,7 +106,16 @@ function Button_Save ({
 
     return (
         <>
-        
+
+            <div className = "Status_Network_Div">
+                
+                <span className = {`Status_Dot ${is_online ? "Online" : "Offline"}`}/> {/* Bolinha */}
+
+                <p> {is_online ? "Online" : "Offline"} </p>
+                    
+            </div>
+
+
             <div className = "Button_Div"> 
 
                 <div className = "Button">
