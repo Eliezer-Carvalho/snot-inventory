@@ -1,5 +1,7 @@
 import { useState } from "react";
 
+import {Trash, CirclePlus} from "lucide-react"
+
 import "./Inputs_Table.css"
 
 
@@ -162,7 +164,7 @@ function Inputs_Table ({table, setTable}) {
 
                                 <td>
                                     <button type = "button" onClick = {() => Remover_Linhas (linha.id)}> 
-                                        Eliminar Linha
+                                        <Trash size = {20}/>
                                     </button>
                                 </td>
                             
@@ -175,7 +177,8 @@ function Inputs_Table ({table, setTable}) {
             <div className = "Inputs_Table_AddButton_Div">
 
                 <button type = "button" onClick = {() => Add_Linhas (setTable)}> 
-                    Adicionar Dispositivo 
+                    <CirclePlus size = {20} />
+                     
                 </button>
                     
             </div>

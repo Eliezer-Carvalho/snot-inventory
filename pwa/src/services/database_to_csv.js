@@ -38,8 +38,6 @@ async function Database_To_CSV () {
                 header: true, // Inclui Nome das Colunas
                 delimiter: ";", // Separa os valores por ;
                 escapeFormulae: true, // Protege contra fórmulas do Excel
-
-                columns: ["id", "data", "online", "linha", "local", "edificio", "sala", "quadro", "dispositivo", "fila", "posição", "estado", "tipo", "marca", "corrente_nom"]
             }
         );
 
@@ -66,7 +64,7 @@ async function Database_To_CSV () {
     
         return {
             "success": true,
-            "message": `Ficheiro ${data}.csv descarregado com sucesso!`
+            "message": `Download do ficheiro ${data}.csv inciado!`
         }
     
     }
