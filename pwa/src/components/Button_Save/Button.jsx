@@ -23,8 +23,8 @@ function Button_Save ({
     const [msg_save_db, setMsg_save_db] = useState ("")
     const [msg_save_csv, setMsg_save_csv] = useState ("")
     const [msg_clear_db, setMsg_clear_db] = useState ("")
-
-    const is_online = navigator.onLine;
+    // Checka se está online
+    const [is_online, setIs_online] = useState (navigator.onLine)
 
 
     async function After_Save_DB () {
@@ -102,6 +102,23 @@ function Button_Save ({
 
         return () => clearTimeout (timer);
     }, [msg_clear_db, msg_save_csv, msg_save_db])
+
+
+    // Aqui vamos usar 'useEffect' porque o estado de online para offline não estavam a mudar de maneira consistente, só após clicar em algo.
+    useEffect (() => {
+
+        const update = () => setIs_online (navigator.onLine);
+
+        window.addEventListener ('online', update);
+        window.addEventListener ('offline', update);
+
+        return () => {
+            window.removeEventListener ('online', update);
+            window.removeEventListener ('offline', update);
+        };
+    }, []);
+
+            
 
 
     return (
