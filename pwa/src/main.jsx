@@ -10,10 +10,12 @@ window.matchMedia ('(display-mode: standalone)').matches ||
 window.navigator.standalone === true; 
 
 
-alert (JSON.stringify ({
-    standalone: window.matchMedia('(display-mode: standalone)').matches,
-    ios: window.navigator.standalone,
-    fullscreen: window.matchMedia('(display-mode: fullscreen)').matches
+alert(JSON.stringify({
+  browser: window.matchMedia('(display-mode: browser)').matches,
+  standalone: window.matchMedia('(display-mode: standalone)').matches,
+  minimalUI: window.matchMedia('(display-mode: minimal-ui)').matches,
+  ios: window.navigator.standalone,
+  url: window.location.href
 }));
 
 
