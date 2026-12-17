@@ -18,8 +18,8 @@ function Inputs_Table ({table, setTable}) {
             {
                 "id": crypto.randomUUID (),
                 "dispositivo": "",
-                "fila": 0,
-                "posição": 0,
+                "fila": "",
+                "posição": "",
                 "estado": "",
                 "tipo": "",
                 "marca": "",

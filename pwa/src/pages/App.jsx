@@ -1,8 +1,8 @@
 import { useState } from "react";
 
-import Input from "./components/Inputs/Input";
-import Inputs_Table from "./components/Inputs_Table/Inputs_Table";
-import Button from "./components/Button_Save/Button";
+import Input from "../components/Inputs/Input";
+import Inputs_Table from "../components/Inputs_Table/Inputs_Table";
+import Button from "../components/Button_Save/Button";
 
 
 function App () {
@@ -19,12 +19,12 @@ function App () {
             {
                 "id": crypto.randomUUID (),
                 "dispositivo": "",
-                "fila": 0,
-                "posição": 0,
-                "estado": "",
+                "fila": "",
+                "posição": "",
+                "estado": "Ligado",
                 "tipo": "",
                 "marca": "",
-                "corrente_nom": 0
+                "corrente_nom": ""
             }
         ]
     )

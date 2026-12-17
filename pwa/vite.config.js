@@ -16,9 +16,26 @@ export default defineConfig({
 
     manifest: {
       name: 'snot-inventory',
-      short_name: 'snot',
-      description: 'snot-inventory',
+      short_name: 'IP',
+      description: 'Uma Progressive Web Application para realizar inventários',
       theme_color: '#1E9D8B',
+      background_color: '#1E9D8B',
+      display: 'standalone', // MUITO IMPORTANTE!
+
+      icons: [
+        {
+          src: "/IP_LogomarcaPrincipal_RGB-Cor.png",
+          sizes: "192x192",
+          type: "image/png"
+        },
+        {
+          src: "/IP_LogomarcaPrincipal_RGB-Cor.png",
+          sizes: "512x512",
+          type: "image/png"
+        }
+      ]
+
+
     },
 
     workbox: {

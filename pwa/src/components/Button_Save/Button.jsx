@@ -34,9 +34,9 @@ function Button_Save ({
             {
                 id: crypto.randomUUID(),
                 dispositivo: "",
-                fila: 0,
-                posição: 0,
-                estado: "",
+                fila: "",
+                posição: "",
+                estado: "Ligado",
                 tipo: "",
                 marca: "",
                 corrente_nom: ""
