@@ -95,4 +95,4 @@ git commit -m "Mensagem [skip ci]"
 - Adicionado botões
 - Adicionada opção de limpar base de dados
 - Alterado nome de ficheiro de exportação
-
+- Adicionada lógica de install vs não install

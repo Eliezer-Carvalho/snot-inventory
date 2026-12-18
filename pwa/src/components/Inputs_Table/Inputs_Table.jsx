@@ -22,7 +22,7 @@ function Inputs_Table ({table, setTable}) {
                 "dispositivo": "",
                 "fila": "",
                 "posição": "",
-                "estado": "",
+                "estado": "Ligado",
                 "tipo": "",
                 "marca": "",
                 "corrente_nom": ""
