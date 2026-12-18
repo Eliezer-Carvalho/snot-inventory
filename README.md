@@ -104,4 +104,4 @@ git commit -m "Mensagem [skip ci]"
 
 <hr>
 
-<p align = "center">  <img width = "800" height = "290" src = "imgs\Snot Inventário V1.drawio.png">  </p>
+<p align = "center">  <img width = "1200" height = "380" src = "imgs\Snot Inventário V1.drawio.png">  </p>
