@@ -1,172 +1,257 @@
-/* Button_Save */
+/* ============================================================
+   Button_Save — estado de rede, botão guardar e pop-up
+   ============================================================ */
+
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #1b2a28;
+  --muted: #6b7f7b;
+  --border: #e2ebe8;
+  --accent: #1e9d8b;
+  --accent-strong: #168575;
+  --accent-soft: #e6f3f0;
+  --success: #1e9d8b;
+  --success-soft: #e6f3f0;
+  --danger: #d64545;
+  --danger-soft: #fbeaea;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(27, 42, 40, 0.08);
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- Layout da página principal (App) ----------
+   Os componentes são irmãos diretos de #root, por isso o
+   layout da página é aplicado aqui via #root. */
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+#root {
+  min-height: 100dvh;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: start;
+}
+
+/* 1.ª linha: estado de rede (esquerda) + botão guardar (direita) */
+#root > .Status_Network_Div {
+  grid-column: 1;
+  justify-self: start;
+}
+
+#root > .Button_Div {
+  grid-column: 2;
+  justify-self: end;
+}
+
+/* Campos de texto */
+#root > .Input_Div {
+  grid-column: 1 / -1;
+  max-width: 640px;
+}
+
+/* Tabela a toda a largura, com mais espaço acima */
+#root > .Inputs_Table_Div {
+  grid-column: 1 / -1;
+  margin-top: 12px;
+}
+
+/* ---------- Ecrãs pequenos ---------- */
+
+@media (max-width: 640px) {
+  #root {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  #root > .Button_Div {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  #root > .Input_Div {
+    max-width: none;
+  }
+}
+
+/* ---------- Estado de rede ---------- */
+
+.Status_Network_Div {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-family: var(--font);
+}
+
+.Status_Dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.Status_Dot.Online {
+  background: var(--success);
+  box-shadow: 0 0 0 4px var(--success-soft);
+}
+
+.Status_Dot.Offline {
+  background: var(--danger);
+  box-shadow: 0 0 0 4px var(--danger-soft);
+}
+
+.Status_Network_Div p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ---------- Botão guardar ---------- */
+
 .Button_Div {
-    display: flex;
-    justify-content: flex-end;
-    padding: 0 0 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.Button {
+  display: inline-flex;
 }
 
 .Button button {
-    background: #1f2937;
-    color: #ffffff;
-    border: none;
-    padding: 9px 20px;
-    border-radius: 8px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    font-family: inherit;
-    letter-spacing: 0.02em;
-    cursor: pointer;
-    transition: background 0.15s ease, box-shadow 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(30, 157, 139, 0.3);
+  transition: background-color 0.2s, transform 0.2s;
 }
 
 .Button button:hover {
-    background: #111827;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  background: var(--accent-strong);
+  transform: scale(1.06);
 }
 
 .Button button:active {
-    transform: translateY(1px);
+  transform: scale(0.96);
 }
 
-/* Pop-Up */
+/* ---------- Pop-up de confirmação ---------- */
+
 .Pop_Up_Save_Screen_Div {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 16px;
-    background: rgba(15, 23, 42, 0.45);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
-    animation: popupFade 0.2s ease both;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(27, 42, 40, 0.4);
+  backdrop-filter: blur(4px);
+  font-family: var(--font);
 }
 
 .Pop_Up_Save_Screen_Div h3 {
-    margin: 0;
-    color: #ffffff;
-    font-size: 1rem;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    text-align: center;
+  margin: 0 0 20px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  text-align: center;
 }
 
 .Pop_Up_Save_Screen {
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
-    border-radius: 10px;
-    padding: 18px;
-    width: 100%;
-    max-width: 320px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    animation: popupCard 0.25s ease both;
-}
-
-@keyframes popupFade {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
-}
-
-@keyframes popupCard {
-    from {
-        opacity: 0;
-        transform: scale(0.95);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 380px;
+  padding: 24px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 20px 50px rgba(27, 42, 40, 0.2);
 }
 
 .Pop_Up_Save_Screen button {
-    width: 100%;
-    padding: 9px 14px;
-    border-radius: 8px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    font-family: inherit;
-    cursor: pointer;
-    border: none;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
 }
 
-/* Guardar Dados */
-.Pop_Up_Save_Screen button:nth-of-type(1) {
-    background: #1f2937;
-    color: #ffffff;
+.Pop_Up_Save_Screen button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
 }
 
-.Pop_Up_Save_Screen button:nth-of-type(1):hover {
-    background: #111827;
-}
-
-/* Exportar CSV */
+/* Botão "Limpar a Base de Dados" — ação destrutiva */
 .Pop_Up_Save_Screen button:nth-of-type(2) {
-    background: #ffffff;
-    color: #1f2937;
-    border: 1px solid #d1d5db;
+  color: var(--danger);
 }
 
 .Pop_Up_Save_Screen button:nth-of-type(2):hover {
-    background: #f3f4f6;
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
 }
 
-/* Cancelar */
-.Pop_Up_Save_Screen button:nth-of-type(3) {
-    background: transparent;
-    color: #6b7280;
-    border: 1px solid #e5e7eb;
+/* Botão "Cancelar" — ação neutra */
+.Pop_Up_Save_Screen button:last-child {
+  border: none;
+  background: transparent;
+  color: var(--muted);
 }
 
-.Pop_Up_Save_Screen button:nth-of-type(3):hover {
-    background: #f3f4f6;
-    color: #1f2937;
+.Pop_Up_Save_Screen button:last-child:hover {
+  background: #f4f9f7;
+  color: var(--text);
 }
 
+/* Mensagens de feedback */
 .Pop_Up_Save_Screen p {
-    margin: 0;
-    text-align: center;
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: #1f2937;
-    background: #f3f4f6;
-    border: 1px solid #e5e7eb;
-    border-radius: 8px;
-    padding: 6px 10px;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--success-soft);
+  color: var(--success);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
 }
 
-@media (max-width: 640px) {
-    .Button button {
-        padding: 8px 16px;
-        font-size: 0.8rem;
-    }
+/* ---------- Ecrãs pequenos ---------- */
 
-    .Pop_Up_Save_Screen_Div {
-        padding: 12px;
-    }
-
-    .Pop_Up_Save_Screen_Div h3 {
-        font-size: 0.95rem;
-    }
-
-    .Pop_Up_Save_Screen {
-        padding: 16px;
-        border-radius: 10px;
-        max-width: 300px;
-    }
-
-    .Pop_Up_Save_Screen button {
-        padding: 8px 12px;
-        font-size: 0.8rem;
-    }
+@media (max-width: 480px) {
+  .Pop_Up_Save_Screen {
+    padding: 18px;
+  }
 }

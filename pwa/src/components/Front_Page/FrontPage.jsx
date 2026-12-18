@@ -2,6 +2,8 @@ import { useState } from "react";
 
 import { Smartphone, MonitorPc, SquareArrowUpExit, SquarePlus, Check, EllipsisVertical, Download, LayoutGridPlus, MonitorDown, Computer} from "lucide-react";
 
+import "./FrontPage.css"
+
 
 function FrontPage () {
 

@@ -1,0 +1,270 @@
+/* ============================================================
+   FrontPage — página de instalação da PWA (vista no browser)
+   ============================================================ */
+
+:root {
+  --accent: #1e9d8b;
+  --accent-strong: #168575;
+  --accent-soft: #e6f3f0;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #1b2a28;
+  --muted: #6b7f7b;
+  --border: #e2ebe8;
+  --radius: 10px;
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+/* Tudo cabe no ecrã: centralizado, sem scroll */
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 16px;
+}
+
+.FrontPage_Div {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.FrontPage_Header {
+  margin: 0 0 4px;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.FrontPage_SubHeader {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* ---------- Botões de plataforma ---------- */
+
+.FrontPage_Div button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.FrontPage_Div button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.FrontPage_Div button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Passos de instalação ----------
+   Cada passo é uma linha: [número] [título] [ícone],
+   com a descrição logo abaixo do título.
+   A colocação é explícita para garantir o alinhamento. */
+
+.FrontPage_PopUps_Div {
+  width: 100%;
+  max-width: 560px;
+  margin: 24px auto auto;
+  display: grid;
+  grid-template-columns: 44px 1fr 48px;
+  gap: 2px 16px;
+  align-items: center;
+}
+
+/* Passo 1 */
+.FrontPage_PopUp_IOS_1 { grid-column: 1; grid-row: 1; }
+.FrontPage_PopUp_IOS_1_Header { grid-column: 2; grid-row: 1; }
+.FrontPage_PopUp_IOS_1_SubHeader { grid-column: 2; grid-row: 2; }
+.FrontPage_PopUp_IOS_1_Logo { grid-column: 3; grid-row: 1; }
+
+/* Passo 2 */
+.FrontPage_PopUp_IOS_2 { grid-column: 1; grid-row: 3; }
+.FrontPage_PopUp_IOS_2_Header { grid-column: 2; grid-row: 3; }
+.FrontPage_PopUp_IOS_2_SubHeader { grid-column: 2; grid-row: 4; }
+.FrontPage_PopUp_IOS_2_Logo { grid-column: 3; grid-row: 3; }
+
+/* Passo 3 */
+.FrontPage_PopUp_IOS_3 { grid-column: 1; grid-row: 5; }
+.FrontPage_PopUp_IOS_3_Header { grid-column: 2; grid-row: 5; }
+.FrontPage_PopUp_IOS_3_SubHeader { grid-column: 2; grid-row: 6; }
+.FrontPage_PopUp_IOS_3_Logo { grid-column: 3; grid-row: 5; }
+
+/* Passo 1 — Android */
+.FrontPage_PopUp_AND_1 { grid-column: 1; grid-row: 1; }
+.FrontPage_PopUp_AND_1_Header { grid-column: 2; grid-row: 1; }
+.FrontPage_PopUp_AND_1_SubHeader { grid-column: 2; grid-row: 2; }
+.FrontPage_PopUp_AND_1_Logo { grid-column: 3; grid-row: 1; }
+
+/* Passo 2 — Android */
+.FrontPage_PopUp_AND_2 { grid-column: 1; grid-row: 3; }
+.FrontPage_PopUp_AND_2_Header { grid-column: 2; grid-row: 3; }
+.FrontPage_PopUp_AND_2_SubHeader { grid-column: 2; grid-row: 4; }
+.FrontPage_PopUp_AND_2_Logo { grid-column: 3; grid-row: 3; }
+
+/* Passo 3 — Android */
+.FrontPage_PopUp_AND_3 { grid-column: 1; grid-row: 5; }
+.FrontPage_PopUp_AND_3_Header { grid-column: 2; grid-row: 5; }
+.FrontPage_PopUp_AND_3_SubHeader { grid-column: 2; grid-row: 6; }
+.FrontPage_PopUp_AND_3_Logo { grid-column: 3; grid-row: 5; }
+
+/* Passo 1 — Windows */
+.FrontPage_PopUp_WND_1 { grid-column: 1; grid-row: 1; }
+.FrontPage_PopUp_WND_1_Header { grid-column: 2; grid-row: 1; }
+.FrontPage_PopUp_WND_1_SubHeader { grid-column: 2; grid-row: 2; }
+.FrontPage_PopUp_WND_1_Logo { grid-column: 3; grid-row: 1; }
+
+/* Passo 2 — Windows */
+.FrontPage_PopUp_WND_2 { grid-column: 1; grid-row: 3; }
+.FrontPage_PopUp_WND_2_Header { grid-column: 2; grid-row: 3; }
+.FrontPage_PopUp_WND_2_SubHeader { grid-column: 2; grid-row: 4; }
+.FrontPage_PopUp_WND_2_Logo { grid-column: 3; grid-row: 3; }
+
+/* Passo 3 — Windows */
+.FrontPage_PopUp_WND_3 { grid-column: 1; grid-row: 5; }
+.FrontPage_PopUp_WND_3_Header { grid-column: 2; grid-row: 5; }
+.FrontPage_PopUp_WND_3_SubHeader { grid-column: 2; grid-row: 6; }
+.FrontPage_PopUp_WND_3_Logo { grid-column: 3; grid-row: 5; }
+
+/* Espaço entre passos */
+.FrontPage_PopUps_Div [class$="_2_Header"],
+.FrontPage_PopUps_Div [class$="_3_Header"] {
+  margin-top: 16px;
+}
+
+/* Número do passo */
+.FrontPage_PopUps_Div [class$="_1"],
+.FrontPage_PopUps_Div [class$="_2"],
+.FrontPage_PopUps_Div [class$="_3"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* Título e descrição do passo */
+.FrontPage_PopUps_Div [class$="_Header"] {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.FrontPage_PopUps_Div [class$="_SubHeader"] {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Ícone ilustrativo do passo */
+.FrontPage_PopUps_Div [class$="_Logo"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+}
+
+/* Linha final */
+.FrontPage_PopUps_Div hr {
+  grid-column: 1 / -1;
+  margin: 20px 0 0;
+  border: none;
+  border-top: 1px solid var(--border);
+}
+
+/* ---------- Ecrãs pequenos (prioridade: telemóvel) ---------- */
+
+@media (max-width: 520px) {
+  #root {
+    padding: 16px 14px;
+  }
+
+  .FrontPage_Header {
+    font-size: 24px;
+  }
+
+  .FrontPage_SubHeader {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  /* Botões a toda a largura, compactos */
+  .FrontPage_Div button {
+    width: 100%;
+    justify-content: center;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .FrontPage_PopUps_Div {
+    margin-top: 18px;
+    grid-template-columns: 38px 1fr 42px;
+    gap: 2px 12px;
+  }
+
+  .FrontPage_PopUps_Div [class$="_2_Header"],
+  .FrontPage_PopUps_Div [class$="_3_Header"] {
+    margin-top: 12px;
+  }
+
+  .FrontPage_PopUps_Div [class$="_1"],
+  .FrontPage_PopUps_Div [class$="_2"],
+  .FrontPage_PopUps_Div [class$="_3"] {
+    width: 38px;
+    height: 38px;
+    font-size: 15px;
+  }
+
+  .FrontPage_PopUps_Div [class$="_Header"] {
+    font-size: 14px;
+  }
+
+  .FrontPage_PopUps_Div [class$="_SubHeader"] {
+    font-size: 12px;
+  }
+
+  .FrontPage_PopUps_Div [class$="_Logo"] {
+    width: 42px;
+    height: 42px;
+  }
+
+  .FrontPage_PopUps_Div hr {
+    margin-top: 14px;
+  }
+}

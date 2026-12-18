@@ -1,227 +1,159 @@
-/* Inputs_Table */
-.Inputs_Table_Div {
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
-    border-radius: 12px;
-    padding: 14px;
-    margin: 14px 0;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+/* ============================================================
+   Inputs_Table — tabela de dispositivos
+   ============================================================ */
+
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #1b2a28;
+  --muted: #6b7f7b;
+  --border: #e2ebe8;
+  --accent: #1e9d8b;
+  --accent-strong: #168575;
+  --accent-soft: #e6f3f0;
+  --danger: #d64545;
+  --danger-soft: #fbeaea;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(27, 42, 40, 0.08);
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
 }
 
+.Inputs_Table_Div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  font-family: var(--font);
+}
+
+/* ---------- Título da secção ---------- */
+
 .Inputs_Table_Lable_Div {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 12px;
+  display: flex;
+  align-items: center;
 }
 
 .Inputs_Table_Label {
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: #111827;
-    letter-spacing: 0.01em;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
 }
 
+/* ---------- Tabela ---------- */
+
 .Inputs_Table_Table_Div {
-    overflow-x: auto;
-    border-radius: 10px;
-    border: 1px solid #e5e7eb;
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
 }
 
 .Inputs_Table_Table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.9rem;
+  width: 100%;
+  min-width: 760px; /* força scroll horizontal em ecrãs pequenos */
+  border-collapse: collapse;
 }
 
-.Inputs_Table_Table th,
-.Inputs_Table_Table td {
-    padding: 8px 6px;
-    vertical-align: middle;
-    overflow-wrap: break-word;
-    word-break: break-word;
-}
-
-.Inputs_Table_Table thead th {
-    background: #1f2937;
-    color: #f9fafb;
-    text-align: center;
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-}
-
-.Inputs_Table_Table tbody tr {
-    transition: background 0.15s ease;
-}
-
-.Inputs_Table_Table tbody tr:nth-child(even) {
-    background: #f9fafb;
-}
-
-.Inputs_Table_Table tbody tr:hover {
-    background: #f3f4f6;
+.Inputs_Table_Table th {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  background: #f4f9f7;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
 }
 
 .Inputs_Table_Table td {
-    border-bottom: 1px solid #e5e7eb;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
 }
 
 .Inputs_Table_Table tbody tr:last-child td {
-    border-bottom: none;
+  border-bottom: none;
 }
 
-/* Remove as setas dos inputs de número */
-.Inputs_Table_Table td input[type="number"]::-webkit-outer-spin-button,
-.Inputs_Table_Table td input[type="number"]::-webkit-inner-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
+.Inputs_Table_Table tbody tr:hover {
+  background: #f4f9f7;
 }
 
-.Inputs_Table_Table td input[type="number"] {
-    -moz-appearance: textfield;
-    appearance: textfield;
+/* Campos dentro da tabela */
+.Inputs_Table_Table input,
+.Inputs_Table_Table select {
+  width: 100%;
+  min-width: 90px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.Inputs_Table_Table td input {
-    width: 100%;
-    min-width: 0;
-    padding: 6px 8px;
-    font-size: 0.9rem;
-    font-weight: 500;
-    font-family: inherit;
-    color: #1f2937;
-    background: transparent;
-    border: 1px solid transparent;
-    border-radius: 6px;
-    outline: none;
-    transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+.Inputs_Table_Table input:hover,
+.Inputs_Table_Table select:hover {
+  border-color: #cfe0dc;
 }
 
-.Inputs_Table_Table td input:focus {
-    background: #ffffff;
-    border-color: #2563eb;
-    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
+.Inputs_Table_Table input:focus,
+.Inputs_Table_Table select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
-.Inputs_Table_Table td select {
-    width: 100%;
-    min-width: 0;
-    padding: 6px 8px;
-    font-size: 0.9rem;
-    font-weight: 500;
-    font-family: inherit;
-    color: #1f2937;
-    background: #ffffff;
-    border: 1px solid #d1d5db;
-    border-radius: 6px;
-    outline: none;
-    cursor: pointer;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.Inputs_Table_Table td select:focus {
-    border-color: #2563eb;
-    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
-}
-
+/* Botão de remover linha */
 .Inputs_Table_Table td button {
-    width: 100%;
-    background: #ffffff;
-    border: 1px solid #d1d5db;
-    color: #dc2626;
-    padding: 5px 8px;
-    border-radius: 6px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    font-family: inherit;
-    cursor: pointer;
-    white-space: normal;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--danger);
+  cursor: pointer;
+  transition: background-color 0.2s;
 }
 
 .Inputs_Table_Table td button:hover {
-    background: #dc2626;
-    border-color: #dc2626;
-    color: #ffffff;
+  background: var(--danger-soft);
 }
 
+/* ---------- Botão adicionar linha ---------- */
+
 .Inputs_Table_AddButton_Div {
-    margin-top: 14px;
-    text-align: center;
+  display: flex;
+  justify-content: flex-end;
 }
 
 .Inputs_Table_AddButton_Div button {
-    width: 100%;
-    background: #ffffff;
-    color: #2563eb;
-    border: 1px solid #2563eb;
-    padding: 9px 18px;
-    border-radius: 8px;
-    font-size: 0.95rem;
-    font-weight: 600;
-    font-family: inherit;
-    cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(30, 157, 139, 0.25);
+  transition: background-color 0.2s, transform 0.2s;
 }
 
 .Inputs_Table_AddButton_Div button:hover {
-    background: #2563eb;
-    color: #ffffff;
-}
-
-@media (max-width: 640px) {
-    .Inputs_Table_Div {
-        padding: 8px;
-        border-radius: 10px;
-        margin: 10px 0;
-    }
-
-    .Inputs_Table_Lable_Div {
-        margin-bottom: 8px;
-    }
-
-    .Inputs_Table_Label {
-        font-size: 0.75rem;
-    }
-
-    .Inputs_Table_Table {
-        font-size: 0.52rem;
-    }
-
-    .Inputs_Table_Table th,
-    .Inputs_Table_Table td {
-        padding: 3px 2px;
-    }
-
-    .Inputs_Table_Table thead th {
-        font-size: 0.4rem;
-        padding: 3px 2px;
-        letter-spacing: 0.02em;
-    }
-
-    .Inputs_Table_Table td input,
-    .Inputs_Table_Table td select {
-        font-size: 0.52rem;
-        padding: 3px 4px;
-    }
-
-    .Inputs_Table_Table td button {
-        font-size: 0.35rem;
-        padding: 2px 3px;
-    }
-
-    .Inputs_Table_Table_Div {
-        border-radius: 8px;
-    }
-
-    .Inputs_Table_AddButton_Div {
-        margin-top: 10px;
-    }
-
-    .Inputs_Table_AddButton_Div button {
-        font-size: 0.72rem;
-        padding: 7px 12px;
-    }
+  background: var(--accent-strong, #1d4ed8);
+  transform: scale(1.06);
 }
