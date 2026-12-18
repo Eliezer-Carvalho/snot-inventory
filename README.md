@@ -96,3 +96,12 @@ git commit -m "Mensagem [skip ci]"
 - Adicionada opção de limpar base de dados
 - Alterado nome de ficheiro de exportação
 - Adicionada lógica de install vs não install
+
+<h1> Corrigido e Adicionado 18/12 </h1>
+
+- Correção de um bug que quando adicionávamos linhas à tabela e depois queriamos guardar na base de dados, dava erro porque aparecia que havia valores vazios. Era um bug na maneira como a linha nova da tabela é criada!
+- Adicionada uma guardrail quando o utilizador limpa a base de dados, caso a base de dados já esteja vazia, não há necessidade de limpar nada. Surge uma mensagem a avisar.
+
+<hr>
+
+<p align = "center">  <img width = "800" height = "290" src = "imgs\Snot Inventário V1.drawio.png">  </p>

@@ -18,7 +18,7 @@ function FrontPage () {
 
                 <button className = "IOS" onClick = {() => {setIos (true); setAndroid (false); setWindows (false)}}> <Smartphone size = {10} /> IOS </button>
                 <button className = "Android" onClick = {() => {setAndroid (true); setIos (false); setWindows (false)}}> <Smartphone size = {10} /> Android </button>
-                <button className = "Windows" onClick = {() => {setWindows (true); setIos (false); setAndroid (false)}}> <MonitorPc size = {10}/> </button>
+                <button className = "Windows" onClick = {() => {setWindows (true); setIos (false); setAndroid (false)}}> <MonitorPc size = {10}/> Desktop </button>
 
             </div>
 

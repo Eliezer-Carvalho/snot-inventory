@@ -1,4 +1,3 @@
-import { useState } from "react";
 
 import {Trash, CirclePlus} from "lucide-react"
 
