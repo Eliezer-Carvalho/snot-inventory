@@ -9,7 +9,7 @@
   <img src = "https://img.shields.io/github/repo-size/Eliezer-Carvalho/snot-inventory?style=flat-square">
 </p>
 
-
+https://github.com/user-attachments/assets/e9b4bd20-c49d-47f1-94a9-03d62a682719
 
 
 <h3> Overview </h3>
