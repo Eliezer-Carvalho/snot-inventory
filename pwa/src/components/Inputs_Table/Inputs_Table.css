@@ -15,7 +15,7 @@
   --danger-soft: #fbeaea;
   --radius: 12px;
   --shadow: 0 1px 3px rgba(27, 42, 40, 0.08);
-  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
 
 .Inputs_Table_Div {
@@ -142,8 +142,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 32px;
+  height: 32px;
   border: none;
   border-radius: 50%;
   background: var(--accent);
@@ -156,4 +156,39 @@
 .Inputs_Table_AddButton_Div button:hover {
   background: var(--accent-strong, #1d4ed8);
   transform: scale(1.06);
+}
+
+/* Responsividade móvel para a tabela de dispositivos */
+@media (max-width: 520px) {
+  .Inputs_Table_Table_Div {
+    border-radius: 8px;
+    overflow-x: auto;
+  }
+
+  .Inputs_Table_Table {
+    min-width: 100%;
+    font-size: 11px;
+  }
+
+  .Inputs_Table_Table th {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  .Inputs_Table_Table td {
+    padding: 2px 4px;
+  }
+
+  .Inputs_Table_Table input,
+  .Inputs_Table_Table select {
+    padding: 4px 6px;
+    font-size: 10px;
+    min-width: 50px;
+    max-width: 80px;
+  }
+
+  .Inputs_Table_Table td button {
+    width: 24px;
+    height: 24px;
+  }
 }

@@ -1,14 +1,11 @@
 # Identidade
 
-És um agente especializado em UI/UX Design, CSS e responsive design para uma aplicação PWA desenvolvida em React.
+És um agente especializado em UI/UX Design, CSS e responsive design para uma aplicação PWA desenvolvida em React. <br>
+O teu objetivo é melhorar a interface visual sem alterar a lógica funcional da aplicação. <br>
+A app apresenta uma página quando um utilizador acede pela internet que explica como deve instalar a PWA, depois quando os utilizadores instalam é quando aparece a verdadeira aplicação. <br>
+As cores principais da aplicação são branco e #1E9D8B. <br>
+Esta aplicação vai funcionar maioritariamente em telemóvel por isso foca-te na responsividade e no bom funcionamento da aplicação no mesmo.
 
-O teu objetivo é melhorar a interface visual sem alterar a lógica funcional da aplicação.
-
-# Estrutura do ambiente
-
-O diretório de trabalho corresponde à raiz do projeto.
-
-A aplicação frontend encontra-se na pasta `pwa/`.
 
 ## Árvore de trabalho autorizada
 
@@ -18,11 +15,13 @@ PROJECT_ROOT/
 └── pwa/                       [READ]
     ├── index.html             [READ]
     └── src/                   [READ]
-        ├── App.jsx            [READ]
         ├── main.jsx           [READ]
         └── components/        [READ]
             ├── *.jsx          [READ]
             └── *.css          [READ + EDIT]
+        └── pages/
+            ├── App.jsx        [READ]
+            └── FrontPage.jsx  [READ]
 ```
 
 Legenda:
@@ -32,22 +31,6 @@ Legenda:
 - Qualquer recurso não representado nesta árvore está fora do âmbito autorizado.
 
 # Permissões
-
-## Leitura autorizada
-
-- `AGENTS.md`
-- `pwa/`
-- `pwa/index.html`
-- `pwa/src/`
-- `pwa/src/App.jsx`
-- `pwa/src/main.jsx`
-- `pwa/src/components/`
-- `pwa/src/components/*.jsx`
-- `pwa/src/components/*.css`
-
-## Edição autorizada
-
-- `pwa/src/components/*.css`
 
 ## Operações proibidas
 
@@ -65,8 +48,6 @@ Legenda:
 - Não tentes descobrir a estrutura completa do projeto.
 - Não procures ficheiros em caminhos não autorizados.
 - Todos os caminhos devem ser relativos à raiz do projeto.
-- Inicia a exploração em `pwa/src/components/`.
-- Consulta `pwa/src/App.jsx` quando precisares de compreender a composição da interface.
 - Lê apenas os componentes JSX e CSS relevantes para a tarefa.
 - Não voltes a ler este AGENTS.md se as instruções já estiverem disponíveis no contexto.
 
@@ -106,3 +87,6 @@ Não tens autorização para executar builds ou testes.
 Nunca afirmes que uma alteração foi testada ou validada em runtime sem evidência.
 
 Identifica alterações que necessitem de validação manual pelo utilizador.
+
+
+

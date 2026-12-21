@@ -11,7 +11,7 @@
   --accent: #1e9d8b;
   --accent-soft: #e6f3f0;
   --radius: 10px;
-  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
 
 .Input_Div {
@@ -33,6 +33,16 @@
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--muted);
+}
+
+@media (max-width: 520px) {
+  .Input_Label {
+    font-size: 10px;
+  }
+  .Input_Box {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
 }
 
 .Input_Box_Div {

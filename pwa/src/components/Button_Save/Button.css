@@ -17,7 +17,7 @@
   --danger-soft: #fbeaea;
   --radius: 12px;
   --shadow: 0 1px 3px rgba(27, 42, 40, 0.08);
-  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
 
 /* ---------- Layout da página principal (App) ----------
@@ -32,14 +32,14 @@ body {
 }
 
 #root {
-  min-height: 100dvh;
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 24px;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 12px;
-  align-items: start;
+  min-height: 100dvh !important;
+  max-width: 1000px !important;
+  margin: 0 auto !important;
+  padding: 24px !important;
+  display: grid !important;
+  grid-template-columns: 1fr auto !important;
+  gap: 12px !important;
+  align-items: start !important;
 }
 
 /* 1.ª linha: estado de rede (esquerda) + botão guardar (direita) */
@@ -69,13 +69,13 @@ body {
 
 @media (max-width: 640px) {
   #root {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr auto;
     padding: 16px;
   }
 
   #root > .Button_Div {
-    grid-column: 1;
-    justify-self: start;
+    grid-column: 2;
+    justify-self: end;
   }
 
   #root > .Input_Div {
@@ -170,8 +170,8 @@ body {
 }
 
 .Pop_Up_Save_Screen_Div h3 {
-  margin: 0 0 20px;
-  font-size: 18px;
+  margin: 0 0 16px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--text);
   text-align: center;
@@ -182,8 +182,8 @@ body {
   flex-direction: column;
   gap: 10px;
   width: 100%;
-  max-width: 380px;
-  padding: 24px;
+  max-width: 320px;
+  padding: 20px;
   border-radius: var(--radius);
   background: var(--surface);
   box-shadow: 0 20px 50px rgba(27, 42, 40, 0.2);

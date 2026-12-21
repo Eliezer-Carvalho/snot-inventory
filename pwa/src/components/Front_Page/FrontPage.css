@@ -34,9 +34,15 @@ body {
 .FrontPage_Div {
   margin-top: auto;
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+.FrontPage_Div > h1,
+.FrontPage_Div > p {
+  width: 100%;
   text-align: center;
 }
 
@@ -92,9 +98,9 @@ body {
   max-width: 560px;
   margin: 24px auto auto;
   display: grid;
-  grid-template-columns: 44px 1fr 48px;
-  gap: 2px 16px;
-  align-items: center;
+  grid-template-columns: 36px 1fr 36px;
+  gap: 0 12px;
+  align-items: start;
 }
 
 /* Passo 1 */
@@ -137,6 +143,8 @@ body {
 .FrontPage_PopUp_WND_1 { grid-column: 1; grid-row: 1; }
 .FrontPage_PopUp_WND_1_Header { grid-column: 2; grid-row: 1; }
 .FrontPage_PopUp_WND_1_SubHeader { grid-column: 2; grid-row: 2; }
+/* Correção de typo no JSX: classe WMD em vez de WND */
+.FrontPage_PopUp_WMD_1_SubHeader { grid-column: 2; grid-row: 2; }
 .FrontPage_PopUp_WND_1_Logo { grid-column: 3; grid-row: 1; }
 
 /* Passo 2 — Windows */
@@ -154,7 +162,7 @@ body {
 /* Espaço entre passos */
 .FrontPage_PopUps_Div [class$="_2_Header"],
 .FrontPage_PopUps_Div [class$="_3_Header"] {
-  margin-top: 16px;
+  margin-top: 10px;
 }
 
 /* Número do passo */
@@ -164,12 +172,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   background: var(--accent-soft);
   color: var(--accent);
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -181,7 +189,7 @@ body {
 }
 
 .FrontPage_PopUps_Div [class$="_SubHeader"] {
-  margin: 0;
+  margin: 4px 0 0 0;
   color: var(--muted);
   font-size: 14px;
   line-height: 1.4;
@@ -192,8 +200,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 48px;
-  height: 48px;
+  width: 36px;
+  height: 36px;
   border-radius: var(--radius);
   background: var(--surface);
   border: 1px solid var(--border);
@@ -203,7 +211,7 @@ body {
 /* Linha final */
 .FrontPage_PopUps_Div hr {
   grid-column: 1 / -1;
-  margin: 20px 0 0;
+  margin: 12px 0 0;
   border: none;
   border-top: 1px solid var(--border);
 }
@@ -225,30 +233,35 @@ body {
   }
 
   /* Botões a toda a largura, compactos */
-  .FrontPage_Div button {
+  .FrontPage_Div > h1,
+  .FrontPage_Div > p {
     width: 100%;
+  }
+  .FrontPage_Div button {
+    width: auto;
     justify-content: center;
-    padding: 10px 14px;
+    padding: 10px 12px;
     font-size: 13px;
   }
 
   .FrontPage_PopUps_Div {
     margin-top: 18px;
-    grid-template-columns: 38px 1fr 42px;
-    gap: 2px 12px;
+    grid-template-columns: 32px 1fr 32px;
+    gap: 0 10px;
+    align-items: start;
   }
 
   .FrontPage_PopUps_Div [class$="_2_Header"],
   .FrontPage_PopUps_Div [class$="_3_Header"] {
-    margin-top: 12px;
+    margin-top: 8px;
   }
 
   .FrontPage_PopUps_Div [class$="_1"],
   .FrontPage_PopUps_Div [class$="_2"],
   .FrontPage_PopUps_Div [class$="_3"] {
-    width: 38px;
-    height: 38px;
-    font-size: 15px;
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
   }
 
   .FrontPage_PopUps_Div [class$="_Header"] {
@@ -257,14 +270,15 @@ body {
 
   .FrontPage_PopUps_Div [class$="_SubHeader"] {
     font-size: 12px;
+    margin-top: 4px;
   }
 
   .FrontPage_PopUps_Div [class$="_Logo"] {
-    width: 42px;
-    height: 42px;
+    width: 32px;
+    height: 32px;
   }
 
   .FrontPage_PopUps_Div hr {
-    margin-top: 14px;
+    margin-top: 10px;
   }
 }

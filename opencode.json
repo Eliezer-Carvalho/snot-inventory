@@ -29,17 +29,12 @@
         },
         {
             "action": "read",
-            "resource": "pwa/src/App.css",
-            "effect": "allow"
-        },
-        {
-            "action": "edit",
-            "resource": "pwa/src/App.css",
+            "resource": "pwa/src/pages/",
             "effect": "allow"
         },
         {
             "action": "read",
-            "resource": "pwa/src/App.jsx",
+            "resource": "pwa/src/pages/*.jsx",
             "effect": "allow"
         },
         {
@@ -69,10 +64,8 @@
         },
         {
             "action": "read",
-            "resource": "Agents.md",
+            "resource": "AGENTS.md",
             "effect": "allow"
         }
-
-        
     ]
 }
