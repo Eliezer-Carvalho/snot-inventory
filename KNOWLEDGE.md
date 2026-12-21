@@ -112,3 +112,8 @@ git commit -m "Mensagem [skip ci]"
 <h1> npm run dev vs npm run build </h1>
 
 Um é mais para testar, outro é mais para versão final porque otimiza o código.
+
+
+```
+git tag -a v1.0.0 -m "Initial Release"
+```

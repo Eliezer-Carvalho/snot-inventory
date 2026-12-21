@@ -43,6 +43,7 @@ Anyone can copy or modify the code.
 git clone https://github.com/Eliezer-Carvalho/snot-inventory.git 
 cd snot-inventory
 cd pwa
+npm ci
 npm run dev
 ```
 <hr>
