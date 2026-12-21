@@ -109,3 +109,8 @@ git commit -m "Mensagem [skip ci]"
 ## Dicas para escrever melhores MD para Agentes
 
 - Dizer para ler sempre os .jsx para o mesmo perceber em que contexto está.
+
+
+<h1> npm run dev vs npm run build </h1>
+
+Um é mais para testar, outro é mais para versão final porque otimiza o código.

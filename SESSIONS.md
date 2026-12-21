@@ -5,6 +5,7 @@
 | 16/12 | 61.40 min | 74920 | <a href = "https://huggingface.co/thinkingmachines/Inkling-2-Mini"> thinkingmachines/Inkling-2-Mini </a> | Q2_K_XL | llama.cpp | NVIDIA A4000 |
 | 18/12 | 60.25 min | 65040 | <a href = "https://huggingface.co/Qwen/Qwen3.8-27B"> Qwen/Qwen3.8-27B </a>                               | IQ2_S   | llama.cpp | NVIDIA A4000 |
 | 21/12 | 52.00 min | 59117 | <a href = "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"> meta-models/Muse-Glimmer-1.5-30B </a> | IQ2_XXS | llama.cpp | NVIDIA A4000 |
+| 21/12 | - | 39497 | GPT-6.3 Astra | - | - | - |
 
 
 

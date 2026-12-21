@@ -1,194 +1,223 @@
-/* ============================================================
-   Inputs_Table — tabela de dispositivos
-   ============================================================ */
-
-:root {
-  --bg: #ffffff;
-  --surface: #ffffff;
-  --text: #1b2a28;
-  --muted: #6b7f7b;
-  --border: #e2ebe8;
-  --accent: #1e9d8b;
-  --accent-strong: #168575;
-  --accent-soft: #e6f3f0;
-  --danger: #d64545;
-  --danger-soft: #fbeaea;
-  --radius: 12px;
-  --shadow: 0 1px 3px rgba(27, 42, 40, 0.08);
-  --font: Arial, "Helvetica Neue", Helvetica, sans-serif;
-}
-
 .Inputs_Table_Div {
-  display: flex;
-  flex-direction: column;
+  --device-inset: clamp(12px, 3.5vw, 18px);
+  --field-gap: 12px;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
-  width: 100%;
-  font-family: var(--font);
+  margin-top: 12px;
 }
-
-/* ---------- Título da secção ---------- */
 
 .Inputs_Table_Lable_Div {
   display: flex;
   align-items: center;
+  gap: 10px;
+}
+
+.Inputs_Table_Lable_Div::before {
+  content: "";
+  width: 4px;
+  height: 1.15rem;
+  border-radius: 2px;
+  background: var(--accent);
 }
 
 .Inputs_Table_Label {
-  font-size: 13px;
+  font-size: 1.1875rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-}
-
-/* ---------- Tabela ---------- */
-
-.Inputs_Table_Table_Div {
-  width: 100%;
-  overflow-x: auto;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
-  box-shadow: var(--shadow);
+  letter-spacing: -0.025em;
 }
 
 .Inputs_Table_Table {
   width: 100%;
-  min-width: 760px; /* força scroll horizontal em ecrãs pequenos */
-  border-collapse: collapse;
-}
-
-.Inputs_Table_Table th {
-  padding: 12px 14px;
-  text-align: left;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-  background: #f4f9f7;
-  border-bottom: 1px solid var(--border);
-  white-space: nowrap;
+  border-spacing: 0;
 }
 
 .Inputs_Table_Table td {
-  padding: 8px 10px;
-  border-bottom: 1px solid var(--border);
-  vertical-align: middle;
+  padding: 0;
+  min-width: 0;
 }
 
-.Inputs_Table_Table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-.Inputs_Table_Table tbody tr:hover {
-  background: #f4f9f7;
-}
-
-/* Campos dentro da tabela */
-.Inputs_Table_Table input,
 .Inputs_Table_Table select {
-  width: 100%;
-  min-width: 90px;
-  padding: 8px 10px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  background: var(--surface);
-  color: var(--text);
-  font-family: inherit;
-  font-size: 14px;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.Inputs_Table_Table input:hover,
-.Inputs_Table_Table select:hover {
-  border-color: #cfe0dc;
-}
-
-.Inputs_Table_Table input:focus,
-.Inputs_Table_Table select:focus {
-  outline: none;
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
-}
-
-/* Botão de remover linha */
-.Inputs_Table_Table td button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border: none;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--danger);
+  padding-inline: 8px;
   cursor: pointer;
-  transition: background-color 0.2s;
 }
 
-.Inputs_Table_Table td button:hover {
+.Inputs_Table_Table td button {
+  width: 48px;
+  padding: 0;
   background: var(--danger-soft);
+  color: var(--danger);
 }
-
-/* ---------- Botão adicionar linha ---------- */
 
 .Inputs_Table_AddButton_Div {
   display: flex;
-  justify-content: flex-end;
+  justify-self: end;
+  /* Mesma margem do lixo, incluindo o contorno do cartão ou da tabela. */
+  margin-inline-end: calc(var(--device-inset) + 1px);
 }
 
 .Inputs_Table_AddButton_Div button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border: none;
+  width: 48px;
+  padding: 0;
   border-radius: 50%;
-  background: var(--accent);
-  color: #ffffff;
-  cursor: pointer;
-  box-shadow: 0 6px 16px rgba(30, 157, 139, 0.25);
-  transition: background-color 0.2s, transform 0.2s;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
 }
 
-.Inputs_Table_AddButton_Div button:hover {
-  background: var(--accent-strong, #1d4ed8);
-  transform: scale(1.06);
+@media (hover: hover) {
+  .Inputs_Table_Table td button:hover,
+  .Inputs_Table_AddButton_Div button:hover {
+    border: 1px solid currentColor;
+  }
+
+  .Inputs_Table_Table tbody tr:hover {
+    border-color: var(--accent);
+  }
 }
 
-/* Responsividade móvel para a tabela de dispositivos */
-@media (max-width: 520px) {
+/* Um cartão por dispositivo, seguindo a ordem dos campos no formulário. */
+@media (max-width: 63.99rem) {
+  .Inputs_Table_Table {
+    display: block;
+  }
+
+  .Inputs_Table_Table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+
+  .Inputs_Table_Table tbody {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .Inputs_Table_Table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: end;
+    gap: var(--field-gap);
+    padding: var(--device-inset);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+
+  .Inputs_Table_Table tbody tr:focus-within {
+    border-color: var(--accent);
+  }
+
+  /* A primeira célula reserva espaço para a ação de remover. */
+  .Inputs_Table_Table td:first-child,
+  .Inputs_Table_Table td:last-child {
+    grid-area: 1 / 1 / 2 / 3;
+  }
+
+  .Inputs_Table_Table td:first-child {
+    margin-right: 60px;
+  }
+
+  .Inputs_Table_Table td:last-child {
+    display: flex;
+    justify-self: end;
+  }
+
+  .Inputs_Table_Table td::before {
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .Inputs_Table_Table td:first-child::before {
+    content: "Dispositivo";
+    color: var(--accent-strong);
+  }
+
+  .Inputs_Table_Table td:nth-child(2)::before { content: "Fila"; }
+  .Inputs_Table_Table td:nth-child(3)::before { content: "Posição"; }
+  .Inputs_Table_Table td:nth-child(4)::before { content: "Estado"; }
+  .Inputs_Table_Table td:nth-child(5)::before { content: "Tipo"; }
+  .Inputs_Table_Table td:nth-child(6)::before { content: "Marca"; }
+  .Inputs_Table_Table td:nth-child(7)::before { content: "Corrente nominal"; }
+}
+
+@media (max-width: 19.99rem) {
+  .Inputs_Table_Table td {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  .Inputs_Table_Table tbody tr {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* Com quatro colunas, o lixo fica no fim da segunda. */
+  .Inputs_Table_AddButton_Div {
+    margin-inline-end: calc(50% + var(--field-gap) / 2);
+  }
+}
+
+/* Em ecrãs largos conserva-se a tabela nativa com as colunas alinhadas. */
+@media (min-width: 64rem) {
+  .Inputs_Table_Div {
+    --device-inset: 14px;
+  }
+
   .Inputs_Table_Table_Div {
-    border-radius: 8px;
-    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
   }
 
   .Inputs_Table_Table {
-    min-width: 100%;
-    font-size: 11px;
+    table-layout: fixed;
   }
 
-  .Inputs_Table_Table th {
-    padding: 6px 8px;
-    font-size: 10px;
+  .Inputs_Table_Table th,
+  .Inputs_Table_Table td {
+    padding: 10px 6px;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+
+  .Inputs_Table_Table :is(th, td):first-child {
+    padding-left: var(--device-inset);
+  }
+
+  .Inputs_Table_Table td:last-child {
+    padding-right: var(--device-inset);
+    text-align: right;
   }
 
   .Inputs_Table_Table td {
-    padding: 2px 4px;
+    border-top: 1px solid var(--border);
+    vertical-align: middle;
   }
 
-  .Inputs_Table_Table input,
-  .Inputs_Table_Table select {
-    padding: 4px 6px;
-    font-size: 10px;
-    min-width: 50px;
-    max-width: 80px;
+  .Inputs_Table_Table th:nth-child(2),
+  .Inputs_Table_Table th:nth-child(3) {
+    width: 9%;
   }
 
-  .Inputs_Table_Table td button {
-    width: 24px;
-    height: 24px;
+  .Inputs_Table_Table th:nth-child(4) {
+    width: 9rem;
   }
+
+  /* A coluna de remoção não tem título no cabeçalho da tabela. */
+  .Inputs_Table_Table thead tr::after {
+    content: "";
+    display: table-cell;
+    width: 68px;
+  }
+
+  .Inputs_Table_Table tbody tr:focus-within {
+    background: var(--accent-soft);
+  }
+
 }

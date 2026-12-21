@@ -1,76 +1,55 @@
-/* ============================================================
-   Input — campo de texto da página principal
-   ============================================================ */
-
-:root {
-  --bg: #ffffff;
-  --surface: #ffffff;
-  --text: #1b2a28;
-  --muted: #6b7f7b;
-  --border: #e2ebe8;
-  --accent: #1e9d8b;
-  --accent-soft: #e6f3f0;
-  --radius: 10px;
-  --font: Arial, "Helvetica Neue", Helvetica, sans-serif;
-}
-
+/* Uma coluna, com cada etiqueta por cima do respetivo campo. */
 .Input_Div {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+  min-width: 0;
+}
+
+.Input_Label,
+.Inputs_Table_Table td::before,
+.Inputs_Table_Table th {
+  font-size: 0.875rem;
+  font-weight: 650;
+  color: #304e4d;
+}
+
+/* Controlos comuns à localização e aos dispositivos. */
+.Input_Box,
+.Inputs_Table_Table :is(input, select) {
+  display: block;
   width: 100%;
-  font-family: var(--font);
-}
-
-.Input_Label_Div {
-  display: flex;
-  align-items: center;
-}
-
-.Input_Label {
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--muted);
-}
-
-@media (max-width: 520px) {
-  .Input_Label {
-    font-size: 10px;
-  }
-  .Input_Box {
-    font-size: 12px;
-    padding: 8px 10px;
-  }
-}
-
-.Input_Box_Div {
-  width: 100%;
-}
-
-.Input_Box {
-  width: 100%;
-  padding: 12px 14px;
-  border: 1px solid var(--border);
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid #b9cfcb;
   border-radius: var(--radius);
   background: var(--surface);
   color: var(--text);
-  font-family: inherit;
-  font-size: 15px;
-  transition: border-color 0.2s, box-shadow 0.2s;
+  font-size: max(16px, 1rem);
 }
 
 .Input_Box::placeholder {
-  color: #9fb3af;
+  color: #647a79;
+  opacity: 1;
 }
 
-.Input_Box:hover {
-  border-color: #cfe0dc;
+@media (hover: hover) {
+  .Input_Box:hover,
+  .Inputs_Table_Table :is(input, select):hover {
+    border-color: var(--accent);
+  }
 }
 
-.Input_Box:focus {
-  outline: none;
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
+.Input_Box:focus,
+.Inputs_Table_Table :is(input, select):focus {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: -2px;
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.Input_Div:focus-within .Input_Label,
+.Inputs_Table_Table td:focus-within::before {
+  color: var(--accent-strong);
 }
