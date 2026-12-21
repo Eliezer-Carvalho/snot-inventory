@@ -35,6 +35,49 @@ This Progressive Web Application (PWA) was created to modernize this process, pr
 <hr>
 
 
+
+<h3> Project Tree </h3>
+
+```text
+snot-inventory/
+├── .github/
+├── imgs/
+│
+├── pwa/
+│   ├── src/
+│       ├── components/
+│           ├── Button_Save/
+│               ├── Button.jsx
+│               └── Button.css
+│           └── Front_Page/
+│               ├── FrontPage.jsx
+│               └── FrontPage.css
+│           └── Inputs/
+│               ├── Input.jsx
+│               └── Input.css
+│           └── Inputs_Table/
+│               ├── Inputs_Table.jsx
+│               └── Inputs_Table.css
+│       └── hooks/
+│           ├── database.js
+│       └── pages/
+│           ├── FrontPage.jsx
+│           └── FrontPage.css
+│       └── services/
+│           ├── database_add.jsx
+│           └── database_clear.jsx
+│           └── database_to_csv.jsx
+│       └── main.jsx
+│
+│   └── index.html
+│   └── vite.config.js
+│
+└── README.md
+```
+<hr>
+
+
+
 <h3> Usage </h3>
 
 Anyone can copy or modify the code.
@@ -47,11 +90,3 @@ npm ci
 npm run dev
 ```
 <hr>
-
-
-
-<h3> Roadmap </h3>
-
-This version is specific to one use case. In the future, the idea might be to generalize this application for more use cases.
-
-
