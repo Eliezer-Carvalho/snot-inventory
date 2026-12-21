@@ -31,8 +31,8 @@ This Progressive Web Application (PWA) was created to modernize this process, pr
 
 <h3> Architecture </h3>
 
-<p align = "center">  <img width = "1200" height = "400" src = "imgs\Snot Inventário V1.drawio.png">  </p>
-
+<p align = "center">  <img width = "1000" height = "700" src = "imgs\Snot Inventário V1.drawio.png">  </p>
+<hr>
 
 
 <h3> Usage </h3>
@@ -40,10 +40,12 @@ This Progressive Web Application (PWA) was created to modernize this process, pr
 Anyone can copy or modify the code.
 
 ```cmd
-git clone 
-cd
+git clone https://github.com/Eliezer-Carvalho/snot-inventory.git 
+cd snot-inventory
+cd pwa
 npm run dev
 ```
+<hr>
 
 
 
