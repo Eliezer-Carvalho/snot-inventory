@@ -31,7 +31,7 @@ This Progressive Web Application (PWA) was created to modernize this process, pr
 
 <h3> Architecture </h3>
 
-<p align = "center">  <img width = "1000" height = "700" src = "imgs\Snot Inventário V1.drawio.png">  </p>
+<p align = "center">  <img width = "1200" height = "400" src = "imgs\Snot Inventário V1.drawio.png">  </p>
 <hr>
 
 
@@ -94,5 +94,5 @@ npm run dev
 
 <h4> Docker Hub </h4>
 
-<a href = "https://hub.docker.com/repository/docker/eliezer12/snot-inventory/general"> eliezer12/snot-inventory </a>
+<a href = "https://hub.docker.com/r/eliezer12/snot-inventory"> eliezer12/snot-inventory </a>
 <hr>
