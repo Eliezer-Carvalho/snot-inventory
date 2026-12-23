@@ -80,6 +80,8 @@ snot-inventory/
 
 <h3> Usage </h3>
 
+<h4> Git Clone </h4>
+
 Anyone can copy or modify the code.
 
 ```cmd
@@ -89,4 +91,8 @@ cd pwa
 npm ci
 npm run dev
 ```
+
+<h4> Docker Hub </h4>
+
+<a href = "https://hub.docker.com/repository/docker/eliezer12/snot-inventory/general"> eliezer12/snot-inventory </a>
 <hr>
